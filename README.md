@@ -1,6 +1,6 @@
 # DGAT-TFT: A Graph-Based Deep Learning Model for Simulating Water Temperature in Reservoir-Regulated Rivers
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24995869.svg)](https://doi.org/10.5281/zenodo.24995869)
 
 This repository provides the official implementation of the **DGAT-TFT** water temperature model described in:
 
@@ -90,8 +90,8 @@ If you use this code, please cite:
   title   = {DGAT-TFT: A graph-based deep learning model for simulating water temperature in reservoir-regulated rivers},
   year    = {2026},
   publisher = {Zenodo},
-  doi     = {10.5281/zenodo.XXXXXXX},
-  url     = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi     = {10.5281/zenodo.24995869},
+  url     = {https://doi.org/10.5281/zenodo.24995869}
 }
 ```
 
