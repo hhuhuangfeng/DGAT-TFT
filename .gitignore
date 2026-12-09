@@ -1,0 +1,14 @@
+# Real input data are NOT public: never commit them
+Input_Data.xlsx
+
+# Model outputs
+Results*/
+Result*.xlsx
+Result*.png
+lightning_logs/
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
